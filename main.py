@@ -1,4 +1,4 @@
-"""Write the DIY Sauvage-inspired recipe entry to /output/entry.txt."""
+"""Write the DIY Sauvage-inspired 12% EDT recipe (freezer-filtered) to /output/entry.txt."""
 from pathlib import Path
 
 ENTRY = """Sauvage at Home — 30 mL EDT, 12%, freezer-filtered.
@@ -12,7 +12,7 @@ STEPS
 2. Warm-dissolve ambroxan + vanillin in that alcohol, 35 C water bath, no flame, until clear.
 3. Add lavender, then bergamot last. Macerate 21 days, 15-20 C, dark; shake 10 s daily; day-7 sniff test — if pepper still bites, wait, never re-dose.
 4. Top to 30.0 mL with perfumer's alcohol: 12% EDT. Rest 7 days.
-5. Freeze 24 h at -18 C, filter ice-cold through paper into an amber spray bottle.
+5. Freeze 24 h at -18 C, filter ice-cold through a coffee filter into an amber spray bottle.
 
 SAFETY: patch-test 1 drop inner arm, wait 24 h. Alcohol vapour is flammable — no flames. Mix in a ventilated room. Store sealed, upright, cool, dark, away from children."""
 
